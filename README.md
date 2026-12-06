@@ -90,25 +90,23 @@ These results demonstrate how forecasting errors can be used to identify periods
 
 ## Project Structure
 
+```text
 urban-mobility-demand-forecasting/
-│
 ├── data/
-│   └── (dataset excluded from GitHub)
-│
+│   └── raw/                     # Dataset excluded from GitHub
 ├── notebooks/
 │   └── 01_data_exploration.ipynb
-│
 ├── src/
 │   └── urban_mobility_forecasting_demand/
 │       └── __init__.py
-│
 ├── .gitignore
 ├── .python-version
 ├── pyproject.toml
 ├── uv.lock
 └── README.md
+```
 
-The raw dataset is stored locally in data/raw/ and is excluded from version control because of its file size. It can be downloaded from the NYC TLC website.
+The raw dataset is stored locally in `data/raw/` and is excluded from version control because of its file size. It can be downloaded from the [NYC TLC website](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page).
 
 ## Conclusion
 
